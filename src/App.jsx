@@ -11,6 +11,7 @@ import Status from "./Status";
 import Lists from "./Lists";
 import Sort from "./Sort";
 import TipCalcolator from "./tip-calcolator/TipCalcolator";
+import Final from "./nSplit/Final";
 
 export default function App() {
   const [items, setItems] = useState([]);
@@ -36,6 +37,7 @@ export default function App() {
             <Route path='product/:product_id'  element={<Product />} />
           </Route>
           <Route path="tip-calcolator" element={ <TipCalcolator />} />
+          <Route path="nsplit" element={ <Final/>} />
         </Route>
       </Routes>
     </BrowserRouter>
